@@ -1,5 +1,3 @@
-# Creating a basic tweak
-
 This page will be a quick start guide to creating a simple tweak called `LogPlanet` that will log every time the planet is switched. Before looking through this guide, be sure to have UnityModManager (UMM) and AdofaiTweaks installed.
 
 ## Helpful docs
