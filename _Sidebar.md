@@ -1,3 +1,5 @@
+[Home](https://github.com/PizzaLovers007/AdofaiTweaks/wiki)
+
 ## Guides
 
 * [Creating a basic tweak](https://github.com/PizzaLovers007/AdofaiTweaks/wiki/Creating-a-basic-tweak)
