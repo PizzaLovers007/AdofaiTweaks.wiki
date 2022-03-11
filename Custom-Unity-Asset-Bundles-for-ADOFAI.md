@@ -1,5 +1,3 @@
-# Custom Unity Asset Bundles for ADOFAI
-
 Unity Asset Bundles are extremely useful for importing images, sounds, fonts, or more into your mod. This guide will show a step-by-step process to create the bundle and use it in the mod.
 
 ## Setting up a Unity project
