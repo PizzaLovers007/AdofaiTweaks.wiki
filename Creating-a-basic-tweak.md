@@ -139,15 +139,15 @@ Build the tweak using `Ctrl + Shift + B`, then copy the `AdofaiTweaks.dll` file 
 
 Once you have copied the file over, open ADOFAI and press `Ctrl + F10` to look at the settings. You should see it in the list of tweaks disabled.
 
-![log_planet_settings_disabled](https://github.com/PizzaLovers007/AdofaiTweaks/blob/master/Wiki/log_planet_settings_disabled.png)
+![log_planet_settings_disabled](https://github.com/PizzaLovers007/AdofaiTweaks/blob/master/Wiki/BasicTweak/log_planet_settings_disabled.png)
 
 Enabling it will show the "Write log..." toggle, which you should enable as well.
 
-![log_planet_settings_enabled](https://github.com/PizzaLovers007/AdofaiTweaks/blob/master/Wiki/log_planet_settings_enabled.png)
+![log_planet_settings_enabled](https://github.com/PizzaLovers007/AdofaiTweaks/blob/master/Wiki/BasicTweak/log_planet_settings_enabled.png)
 
 Then, close the menu and move around a bit. Open the menu back up to look at the logs, and you should see new log messages stating which planet you just switched to when moving.
 
-![log_planet_logs](https://github.com/PizzaLovers007/AdofaiTweaks/blob/master/Wiki/log_planet_logs.png)
+![log_planet_logs](https://github.com/PizzaLovers007/AdofaiTweaks/blob/master/Wiki/BasicTweak/log_planet_logs.png)
 
 ## Conclusion
 
