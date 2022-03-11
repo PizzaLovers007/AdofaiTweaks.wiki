@@ -1,6 +1,6 @@
 This page will describe the general flow of tweak execution as well as provide some examples on how each of the lifecycle methods can be used.
 
-![tweak_lifecycle](https://github.com/PizzaLovers007/AdofaiTweaks/blob/master/Wiki/tweak_lifecycle.png)
+![tweak_lifecycle](https://github.com/PizzaLovers007/AdofaiTweaks/blob/master/Wiki/TweakLifecycle/tweak_lifecycle.png)
 
 ## Lifecycle methods
 
